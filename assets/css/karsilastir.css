@@ -1,0 +1,44 @@
+/* ==========================================================================
+   .karsilastir — sürüklenebilir önce / sonra karşılaştırması
+   WP: "amd/karsilastir" blok deseni → çekirdek Group bloğu içinde iki Image
+   bloğu (önce, sonra) + className "karsilastir"; karsilastir.js eklentisi
+   front-end'de kuyruğa alınır. Etiketler data-*-etiket öznitelikleriyle.
+   JS yoksa / yüklenmezse iki görsel yan yana gösterilir.
+   ========================================================================== */
+.karsilastir{position:relative;margin:0;--pos:50%;aspect-ratio:var(--oran,16/10);background:var(--gang,#E6E9EA);border-radius:2px;overflow:hidden;
+  touch-action:pan-y;user-select:none;-webkit-user-select:none;isolation:isolate}
+/* JS öncesi yedek: yan yana */
+.karsilastir:not(.is-ready){display:grid;grid-template-columns:1fr 1fr;gap:4px;aspect-ratio:auto;background:none}
+.karsilastir:not(.is-ready) img{width:100%;aspect-ratio:var(--oran,16/10);object-fit:cover;display:block}
+
+.karsilastir.is-ready{cursor:ew-resize}
+.karsilastir__kat{position:absolute;inset:0;margin:0}
+.karsilastir__kat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;-webkit-user-drag:none}
+.karsilastir__kat--once{clip-path:inset(0 calc(100% - var(--pos)) 0 0);z-index:1}
+
+.karsilastir__etiket{position:absolute;top:12px;z-index:3;padding:5px 12px;border-radius:999px;font-size:var(--fs-14,.875rem);font-weight:600;line-height:1.2;
+  background:rgba(31,43,51,.86);color:#fff;pointer-events:none;max-width:45%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.karsilastir__etiket--once{left:12px}
+.karsilastir__etiket--sonra{right:12px;background:rgba(79,115,86,.94)}
+
+.karsilastir__tutamac{position:absolute;top:0;bottom:0;left:var(--pos);z-index:2;width:0;pointer-events:none}
+.karsilastir__tutamac::before{content:"";position:absolute;top:0;bottom:0;left:-1.5px;width:3px;background:#fff;box-shadow:0 0 0 1px rgba(31,43,51,.35)}
+.karsilastir__tutamac span{position:absolute;top:50%;left:0;width:48px;height:48px;transform:translate(-50%,-50%);border-radius:50%;
+  background:var(--cevher,#C8902E);border:3px solid #fff;display:grid;place-items:center;box-shadow:0 1px 4px rgba(31,43,51,.35)}
+.karsilastir__tutamac svg{width:26px;height:26px;fill:var(--kaya,#1F2B33)}
+
+/* Range input: klavye + ekran okuyucu için; görsel olarak gizli, odakta tutamaç işaretlenir */
+.karsilastir__aralik{position:absolute;left:0;bottom:0;width:100%;height:1px;margin:0;opacity:0;z-index:4;pointer-events:none}
+.karsilastir.is-focus .karsilastir__tutamac span{outline:3px solid var(--cevher,#C8902E);outline-offset:3px;box-shadow:0 0 0 6px #fff}
+.karsilastir.is-dragging .karsilastir__tutamac span{transform:translate(-50%,-50%) scale(1.08)}
+
+/* İpucu: ilk görünümde tutamaç hafifçe sallanır (yalnızca hareket serbestse) */
+@media (prefers-reduced-motion:no-preference){
+  .karsilastir.is-hint .karsilastir__kat--once{transition:clip-path .7s cubic-bezier(.4,0,.2,1)}
+  .karsilastir.is-hint .karsilastir__tutamac{transition:left .7s cubic-bezier(.4,0,.2,1)}
+}
+@media (max-width:480px){
+  .karsilastir__tutamac span{width:42px;height:42px}
+  .karsilastir__etiket{top:8px;font-size:.8125rem;padding:4px 10px}
+  .karsilastir__etiket--once{left:8px}.karsilastir__etiket--sonra{right:8px}
+}

@@ -1,0 +1,408 @@
+[
+  {
+    "terim": "Altın",
+    "tanim": "Yer kabuğunda nadir bulunan, bozulmayan ve paslanmayan kıymetli bir metaldir (simgesi Au). Kuyumculuk dışında elektronik, uzay sanayi, dişçilik ve tıpta da kullanılır; özgül ağırlığı 19,3 g/cm³'tür.",
+    "ilgili": [
+      "Ons (troy ons)",
+      "Dore altın",
+      "Rafinasyon"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/?page_id=359"
+  },
+  {
+    "terim": "Cevher",
+    "tanim": "İçindeki değerli metal ya da mineral, ekonomik olarak çıkarılıp işlenebilecek miktarda olan kayaçtır. Aynı kayaç, metal fiyatı ve üretim maliyetine göre cevher sayılabilir ya da sayılmayabilir.",
+    "ilgili": [
+      "Tenör",
+      "Gang",
+      "Pasa"
+    ],
+    "kaynak": "AMD demo taslağı – teyit edilecek"
+  },
+  {
+    "terim": "Tenör",
+    "tanim": "Cevherdeki değerli metalin oranıdır. Altında genellikle bir ton kayaçtaki altının gramı (g/t) olarak ifade edilir.",
+    "ilgili": [
+      "Gram/ton (g/t)",
+      "Cevher",
+      "Rezerv"
+    ],
+    "kaynak": "AMD demo taslağı – teyit edilecek"
+  },
+  {
+    "terim": "Gram/ton (g/t)",
+    "tanim": "Bir ton kayaçta kaç gram altın bulunduğunu gösteren birimdir. Sitede, bir ton kayaçta 2 gramdan az altın içeren cevherin yığın liçiyle, daha fazlasını içerenin tank liçiyle işlendiği belirtilir.",
+    "ilgili": [
+      "Tenör",
+      "Yığın liçi",
+      "Tank liçi"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/altin-uretiminde-kullanilan-yontemler/"
+  },
+  {
+    "terim": "Gang",
+    "tanim": "Cevherin içinde değerli mineralle birlikte bulunan, ekonomik değeri olmayan minerallerdir (örneğin kuvars, kalsit). Zenginleştirme sırasında değerli mineralden ayrılır.",
+    "ilgili": [
+      "Cevher"
+    ],
+    "kaynak": "AMD demo taslağı – teyit edilecek"
+  },
+  {
+    "terim": "Pasa",
+    "tanim": "Cevhere ulaşmak için kazılıp kaldırılan, ekonomik değeri olmayan kaya ve malzemedir. Belirlenen döküm alanlarında depolanır ve maden kapatılırken rehabilitasyonda değerlendirilir.",
+    "ilgili": [
+      "Dekapaj",
+      "Rehabilitasyon"
+    ],
+    "kaynak": "AMD demo taslağı – teyit edilecek"
+  },
+  {
+    "terim": "Dekapaj",
+    "tanim": "Açık ocak madenciliğinde cevherin üzerini örten toprak ve kayaçların kaldırılması işlemidir. Üstteki bitkisel toprak ayrıca sıyrılıp rehabilitasyon için saklanır.",
+    "ilgili": [
+      "Pasa",
+      "Nebati toprak (bitkisel toprak)",
+      "Açık ocak"
+    ],
+    "kaynak": "AMD demo taslağı – teyit edilecek"
+  },
+  {
+    "terim": "Nebati toprak (bitkisel toprak)",
+    "tanim": "Kayaçların üzerindeki, bitkilerin yetiştiği üst toprak katmanıdır. Sitede belirtildiğine göre maden kazısından önce sıyrılır ve maden bittiğinde sahayı ıslah etmekte kullanılmak üzere saklanır.",
+    "ilgili": [
+      "Dekapaj",
+      "Rehabilitasyon"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/altin-madenciligine-yonelik-iddialar/"
+  },
+  {
+    "terim": "Açık ocak",
+    "tanim": "Cevherin yüzeye yakın olduğu durumlarda, üstteki malzeme kaldırılarak basamaklı bir çukur şeklinde yürütülen madencilik yöntemidir.",
+    "ilgili": [
+      "Yeraltı madenciliği",
+      "Dekapaj"
+    ],
+    "kaynak": "AMD demo taslağı – teyit edilecek"
+  },
+  {
+    "terim": "Yeraltı madenciliği",
+    "tanim": "Cevherin derinde olduğu durumlarda, yüzeyden açılan tünel, galeri veya kuyularla cevhere ulaşılarak yapılan madencilik yöntemidir. Yüzeydeki arazi kullanımı açık ocağa göre daha azdır.",
+    "ilgili": [
+      "Açık ocak"
+    ],
+    "kaynak": "AMD demo taslağı – teyit edilecek"
+  },
+  {
+    "terim": "Sondaj",
+    "tanim": "Maden aramada yer altındaki kayaçlardan örnek almak için yapılan delme işlemidir. Derneğin kitabında, doktorların kan örneği almak için şırınga kullanmasına benzetilir; arama sondajlarında zararlı kimyasal kullanılmadığı belirtilir.",
+    "ilgili": [
+      "Karot",
+      "Maden arama ruhsatı"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/wp-content/uploads/2024/06/Altin-Uretimine-Dair-Bilgimiz.pdf"
+  },
+  {
+    "terim": "Karot",
+    "tanim": "Sondaj makinesiyle yer altındaki kayaçlardan alınan silindir şeklindeki kayaç örneğidir. Analiz edilerek kayaçta işe yarar miktarda maden olup olmadığı araştırılır.",
+    "ilgili": [
+      "Sondaj",
+      "Kaynak (jeolojik)"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/wp-content/uploads/2024/06/Altin-Uretimine-Dair-Bilgimiz.pdf"
+  },
+  {
+    "terim": "Kaynak (jeolojik)",
+    "tanim": "Yer kabuğunda bulunan ve ekonomik olarak çıkarılma potansiyeli taşıyan, miktarı ve tenörü sondaj ve analiz verileriyle tahmin edilmiş maden birikimidir.",
+    "ilgili": [
+      "Rezerv",
+      "Sondaj"
+    ],
+    "kaynak": "AMD demo taslağı – teyit edilecek"
+  },
+  {
+    "terim": "Rezerv",
+    "tanim": "Bir maden kaynağının, teknik ve ekonomik çalışmalarla işletilebilir olduğu gösterilmiş kısmıdır. Kaynağın tamamı rezerv değildir.",
+    "ilgili": [
+      "Kaynak (jeolojik)",
+      "Tenör"
+    ],
+    "kaynak": "AMD demo taslağı – teyit edilecek"
+  },
+  {
+    "terim": "Maden arama ruhsatı",
+    "tanim": "Yalnızca maden aranmasına izin veren, belirli süreli geçici belgedir; bu ruhsatla üretim yapılamaz. Sitede süresinin maden gruplarına göre 3-7 yıl olabileceği belirtilir.",
+    "ilgili": [
+      "Maden işletme ruhsatı",
+      "Maden işletme izni"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/?page_id=359"
+  },
+  {
+    "terim": "Maden işletme ruhsatı",
+    "tanim": "Arama döneminde keşfedilen kaynağın nasıl çıkarılacağı, zenginleştirileceği ve maden kapandıktan sonra nasıl doğayla uyumlu hale getirileceğine dair çalışmaların yapıldığı dönemin ruhsatıdır. Sitede bu ruhsatla da üretim yapılamayacağı vurgulanır.",
+    "ilgili": [
+      "Maden arama ruhsatı",
+      "Maden işletme izni"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/?page_id=359"
+  },
+  {
+    "terim": "Maden işletme izni",
+    "tanim": "Üretime başlamak için gereken izindir. ÇED olumlu kararı, arazi mülkiyet izni, işyeri açma ve çalışma izni ile Maden Kanunu'nun 7. maddesindeki izinler alındıktan sonra verilir.",
+    "ilgili": [
+      "ÇED (Çevresel Etki Değerlendirmesi)",
+      "Maden işletme ruhsatı"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/?page_id=359"
+  },
+  {
+    "terim": "ÇED (Çevresel Etki Değerlendirmesi)",
+    "tanim": "Bir projenin çevreye olası olumlu ve olumsuz etkilerinin önceden belirlendiği, alınacak önlemlerin ve alternatiflerin değerlendirildiği yasal süreçtir. Madende üretime başlamak için ÇED olumlu kararı gerekir.",
+    "ilgili": [
+      "Maden işletme izni"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/?page_id=359"
+  },
+  {
+    "terim": "Kırma-öğütme",
+    "tanim": "Cevherin, içindeki değerli mineral serbest kalacak kadar küçültülmesidir. Sitede yığın liçi için cevherin nohut büyüklüğünde kırıldığı, tank liçi için un haline gelinceye kadar öğütüldüğü anlatılır.",
+    "ilgili": [
+      "Yığın liçi",
+      "Tank liçi"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/altin-uretiminde-kullanilan-yontemler/"
+  },
+  {
+    "terim": "Flotasyon (köpükle yüzdürme)",
+    "tanim": "Sitedeki tanımıyla \"minerallerin yüzeyini uygun kimyasallar yardımıyla su seven veya sevmeyen hale getirerek birbirinden ayrıştırılması\"dır. Gözle görülebilir irilikteki altınlar siyanür kullanılmadan bu yöntemle ayrılabilir.",
+    "ilgili": [
+      "Kırma-öğütme",
+      "Liç"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/altin-uretiminde-kullanilan-yontemler/"
+  },
+  {
+    "terim": "Liç",
+    "tanim": "Sitedeki tanımıyla \"çözücü özellik gösteren sıvı kimyasalları kullanarak cevherdeki kıymetli metalleri çözüp sıvı hale getirerek kazanma işlemi\"dir. Site bunu çayın demlenmesine veya deterjanın kiri çözmesine benzetir.",
+    "ilgili": [
+      "Yığın liçi",
+      "Tank liçi",
+      "Siyanür"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/altin-uretiminde-kullanilan-yontemler/"
+  },
+  {
+    "terim": "Yığın liçi",
+    "tanim": "Kırılmış cevherin, zemini geçirimsiz hale getirilmiş bir alana yığılıp üzerine kireçli su ve siyanür çözeltisi damlatılarak altının çözündürülmesidir. Sitede, tonunda 2 gramdan az altın bulunan cevherler için kullanıldığı belirtilir.",
+    "ilgili": [
+      "Tank liçi",
+      "Geomembran (jeomembran)",
+      "Liç"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/altin-uretiminde-kullanilan-yontemler/"
+  },
+  {
+    "terim": "Tank liçi",
+    "tanim": "Un haline gelinceye kadar öğütülmüş cevherin çelik tanklarda siyanürlü su ile karıştırılarak altının çözündürülmesidir. Sitede, tonunda 2 gramdan fazla altın bulunan cevherler için kullanıldığı belirtilir.",
+    "ilgili": [
+      "Yığın liçi",
+      "Karbon adsorpsiyonu (CIP/CIL)",
+      "Atık barajı (atık havuzu)"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/altin-uretiminde-kullanilan-yontemler/"
+  },
+  {
+    "terim": "Siyanür",
+    "tanim": "Bir karbon atomuna üçlü bağla bağlı bir azot atomundan oluşan (CN) grubunu içeren kimyasal bileşiklerin genel adıdır; element değildir. Kayaçtaki altını ve gümüşü çözebilen nadir kimyasallardandır; sanayide iplik, plastik ve metal kaplama gibi pek çok alanda da kullanılır.",
+    "ilgili": [
+      "Liç",
+      "Siyanür imha (arıtma)",
+      "Uluslararası Siyanür Yönetim Kodu"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/wp-content/uploads/2024/06/Altin-Uretimine-Dair-Bilgimiz.pdf"
+  },
+  {
+    "terim": "Hidrojen siyanür (HCN)",
+    "tanim": "Siyanürün asidik ortamda dönüştüğü zehirli gazdır. Sitede, altın üretiminde ortam kireçle bazik tutulduğu için (pH 10,5) HCN oluşumunun önlendiği anlatılır.",
+    "ilgili": [
+      "Siyanür"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/altin-madenciligine-yonelik-iddialar/"
+  },
+  {
+    "terim": "Siyanür imha (arıtma)",
+    "tanim": "Altını alınmış malzemedeki siyanürün kimyasal yöntemlerle zararsız bileşiklere parçalanmasıdır. Sitede tank liçinde malzeme atık havuzuna gönderilmeden önce siyanürün %99,8 oranında yok edildiği belirtilir.",
+    "ilgili": [
+      "Atık barajı (atık havuzu)",
+      "Siyanür"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/siyanur-aciklama/"
+  },
+  {
+    "terim": "Karbon adsorpsiyonu (CIP/CIL)",
+    "tanim": "Çözünmüş altının aktif karbon tanelerinin yüzeyine tutunarak sıvıdan ayrılmasıdır. CIP'te (karbon pülpte) karbon liçten sonraki tanklarda, CIL'de (karbon liçte) liçle aynı tanklarda eklenir. Site, aktif karbonun altın siyanür bileşiğini mıknatıs gibi üstüne çektiğini anlatır.",
+    "ilgili": [
+      "Aktif karbon",
+      "Elüsyon (sıyırma)",
+      "Tank liçi"
+    ],
+    "kaynak": "AMD demo taslağı – teyit edilecek"
+  },
+  {
+    "terim": "Aktif karbon",
+    "tanim": "Mercimek büyüklüğünde, gözenekli kömür taneleridir. Sitede, ev tipi su arıtma cihazlarında da kullanıldığı ve sudaki çözünmüş altın siyanür bileşiğini üzerinde topladığı anlatılır.",
+    "ilgili": [
+      "Karbon adsorpsiyonu (CIP/CIL)",
+      "Elüsyon (sıyırma)"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/altin-uretiminde-kullanilan-yontemler/"
+  },
+  {
+    "terim": "Elüsyon (sıyırma)",
+    "tanim": "Altın yüklü aktif karbondaki altının, sıcak ve basınçlı bir çözeltiyle yeniden sıvıya alınmasıdır. Sitede bu adım \"aktif karbondan sıyırma\" olarak geçer; elde edilen sıvı elektroliz ünitesine gönderilir.",
+    "ilgili": [
+      "Aktif karbon",
+      "Elektroliz"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/altin-uretiminde-kullanilan-yontemler/"
+  },
+  {
+    "terim": "Elektroliz",
+    "tanim": "Elektrik akımı uygulanarak sıvıdaki altının katot üzerinde katı halde (katot çamuru) toplanmasıdır. Kurutulan toz altın 1063 °C'de ergitilip külçeye dökülür.",
+    "ilgili": [
+      "Elüsyon (sıyırma)",
+      "Dore altın"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/altin-uretiminde-kullanilan-yontemler/"
+  },
+  {
+    "terim": "Dore altın",
+    "tanim": "Madende üretilen saf olmayan altın külçesidir. Sitedeki tanımıyla genellikle %90'ın üzerinde altın ile gümüş, bakır, çinko gibi elementler içerir ve rafineride saflaştırılır.",
+    "ilgili": [
+      "Rafinasyon"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/?page_id=359"
+  },
+  {
+    "terim": "Rafinasyon",
+    "tanim": "Dore altının içindeki gümüş, bakır gibi elementlerden arındırılarak standart saflıkta altına dönüştürülmesidir. Sitede madenden gelen altının 995/1000 saflıkta Borsa İstanbul'da satılabilir hale getirildiği belirtilir.",
+    "ilgili": [
+      "Dore altın",
+      "LBMA"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/altin-uretiminde-kullanilan-yontemler/"
+  },
+  {
+    "terim": "Ons (troy ons)",
+    "tanim": "Kıymetli metallerde kullanılan ağırlık birimidir; 1 ons 31,1 gramdır. Altın fiyatları uluslararası piyasada dolar/ons olarak belirlenir.",
+    "ilgili": [
+      "Devlet hakkı"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/?page_id=359"
+  },
+  {
+    "terim": "LBMA",
+    "tanim": "Londra Külçe Piyasası Birliği; altın ve gümüş için rafinaj standartlarını belirleyen kuruluştur. Kriterleri sağlayan rafineriler \"Good Delivery\" listesine girer; sitede Türkiye'den İstanbul Altın Rafinerisi ve Nadir Metal Rafineri'nin LBMA'ya akredite olduğu belirtilir.",
+    "ilgili": [
+      "Rafinasyon"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/?page_id=359"
+  },
+  {
+    "terim": "Atık barajı (atık havuzu)",
+    "tanim": "Altını alınmış, öğütülmüş katı-sıvı karışımın depolandığı, zemini geçirimsiz yapılmış tesistir. Kamuoyunda \"siyanür havuzu\" diye anılır; sitede içindeki suyun dinlendirilip tesiste yeniden kullanıldığı anlatılır.",
+    "ilgili": [
+      "Siyanür imha (arıtma)",
+      "Geomembran (jeomembran)"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/siyanur-aciklama/"
+  },
+  {
+    "terim": "Geomembran (jeomembran)",
+    "tanim": "Sızdırmazlık için zemine serilen, yüksek yoğunluklu polietilen (HDPE) gibi plastik esaslı geçirimsiz örtüdür. Sitede Türkiye'de yığın liçi zeminine önce 50 cm kil, üzerine jeomembran serildiği belirtilir.",
+    "ilgili": [
+      "Yığın liçi",
+      "Atık barajı (atık havuzu)"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/altin-uretiminde-kullanilan-yontemler/"
+  },
+  {
+    "terim": "Asit kaya drenajı",
+    "tanim": "Sitedeki tanımıyla sülfür içeren minerallerin hava ve su ile temasa geçip mikroorganizmaların da etkisiyle oksitlenmesi sonucu çevredeki drenaj sularının asidik hale gelmesidir. Sülfürlü mineralin hava ve suyla teması kesilerek önlenir.",
+    "ilgili": [
+      "Pasa",
+      "Su yönetimi"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/altin-madenciligine-yonelik-iddialar/"
+  },
+  {
+    "terim": "Rehabilitasyon",
+    "tanim": "Madencilik faaliyeti biten alanın yeniden şekillendirilip saklanan toprağın serilmesi ve bitkilendirilmesiyle doğaya, tarıma ya da başka bir kullanıma yeniden kazandırılmasıdır. Sitede Ovacık, Efemçukuru, Kışladağ ve Havran gibi örnekler gösterilir.",
+    "ilgili": [
+      "Maden kapatma",
+      "Yeniden ağaçlandırma",
+      "Nebati toprak (bitkisel toprak)"
+    ],
+    "kaynak": "AMD demo taslağı – teyit edilecek"
+  },
+  {
+    "terim": "Maden kapatma",
+    "tanim": "Üretim bittikten sonra maden tesislerinin sökülmesi, atık depolama alanlarının güvenli hale getirilmesi, rehabilitasyonun uygulanması ve alanın bir süre izlenmesini kapsayan planlı süreçtir.",
+    "ilgili": [
+      "Rehabilitasyon",
+      "Atık barajı (atık havuzu)"
+    ],
+    "kaynak": "AMD demo taslağı – teyit edilecek"
+  },
+  {
+    "terim": "Yeniden ağaçlandırma",
+    "tanim": "Maden sahası veya orman izni alınan alanlarda, iş bittikten sonra yöreye uygun ağaç türleri dikilerek bitki örtüsünün yeniden oluşturulmasıdır.",
+    "ilgili": [
+      "Rehabilitasyon",
+      "Amenajman"
+    ],
+    "kaynak": "AMD demo taslağı – teyit edilecek"
+  },
+  {
+    "terim": "Amenajman",
+    "tanim": "Sitedeki tanımıyla bilimsel kurallara dayalı bir orman mühendisliği uygulamasıdır; ormanların nasıl, ne zaman ve ne ölçüde kullanılacağını ve sürekliliği için yapılan dikim/kesim faaliyetlerinin tümünü kapsar.",
+    "ilgili": [
+      "Yeniden ağaçlandırma"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/orman-varligimiz/"
+  },
+  {
+    "terim": "Devlet hakkı",
+    "tanim": "Madencinin, ürettiği madenin değeri üzerinden devlete ödediği paydır. Türkiye'de altın için oran 3213 sayılı Maden Kanunu'na göre altının ons fiyatına bağlı olarak kademeli belirlenir; sitede bunun madencilerin ödediği 8 kalem vergi ve bedelden biri olduğu belirtilir.",
+    "ilgili": [
+      "Ons (troy ons)"
+    ],
+    "kaynak": "AMD demo taslağı – teyit edilecek"
+  },
+  {
+    "terim": "Uluslararası Siyanür Yönetim Kodu",
+    "tanim": "Altın ve gümüş madenciliğinde siyanürün üretiminden taşınmasına, kullanımından imhasına kadar güvenli yönetimi için belirlenmiş gönüllü uluslararası standarttır; Uluslararası Siyanür Yönetim Enstitüsü (ICMI) tarafından yürütülür ve bağımsız denetimle doğrulanır. Dernek 2010'dan beri ICMI ile eğitim işbirliği yapmaktadır.",
+    "ilgili": [
+      "Siyanür",
+      "Siyanür imha (arıtma)"
+    ],
+    "kaynak": "https://altinmadencileri.org.tr/siyanur-aciklama/"
+  },
+  {
+    "terim": "Toz kontrolü",
+    "tanim": "Kırma, eleme, taşıma ve kazı sırasında oluşan tozun sulama, toz tutucu filtreler ve kapalı sistemlerle azaltılmasıdır. Derneğin kitabında kırma-eleme ünitelerinde toz tutucular bulunduğu belirtilir.",
+    "ilgili": [
+      "Kırma-öğütme"
+    ],
+    "kaynak": "AMD demo taslağı – teyit edilecek"
+  },
+  {
+    "terim": "Su yönetimi",
+    "tanim": "Madende suyun temini, kullanımı, arıtılıp yeniden kullanılması ve yağmur suyunun kontrol altında tutulması için yapılan planlama ve uygulamaların tümüdür. Sitede proses suyunun arıtılıp tesiste yeniden kullanıldığı ve saha dışına deşarj yapılmadığı belirtilir.",
+    "ilgili": [
+      "Atık barajı (atık havuzu)",
+      "Asit kaya drenajı"
+    ],
+    "kaynak": "AMD demo taslağı – teyit edilecek"
+  }
+]

@@ -1,0 +1,85 @@
+/* Hakkımızda — sayfaya özel stiller (amd.css bileşenlerine ek) */
+
+/* Kanca: büyük tipografik alıntı */
+.quote-hook{margin:clamp(32px,5vw,64px) 0 0;padding:clamp(4px,1vw,8px) 0 clamp(4px,1vw,8px) clamp(20px,3vw,40px);border-left:6px solid var(--cevher)}
+.quote-hook blockquote{margin:0}
+.quote-hook p{max-width:none}
+.quote-hook__lead{font-size:clamp(1.125rem,1.8vw,1.375rem);line-height:1.5;color:var(--kaya-2);max-width:62ch!important;margin-bottom:.4em}
+.quote-hook__big{font-stretch:112%;font-weight:700;font-size:clamp(2rem,5vw,4rem);line-height:1.05;letter-spacing:-.015em;color:var(--kaya);max-width:18ch!important;margin:0 0 .5em;text-wrap:balance}
+.quote-hook figcaption{font-size:var(--fs-16);color:var(--kaya-2);max-width:68ch}
+.quote-hook figcaption b{color:var(--kaya);font-stretch:106%}
+
+/* Bu sayfada */
+.on-page{margin-top:clamp(32px,4vw,48px);border-top:1px solid var(--cizgi);padding-top:16px}
+.on-page ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:var(--fs-16)}
+.on-page a{color:var(--kaya);font-weight:500}
+
+/* Kuruluş amacı */
+.aims{padding-left:1.2em}
+.aims li{margin-bottom:.7em}
+.aims li::marker{color:var(--cevher-koyu)}
+.fulltext{margin-top:24px;border-top:1px solid var(--cizgi);padding-top:14px}
+.fulltext summary{cursor:pointer;font-weight:600;color:var(--cevher-koyu)}
+.fulltext p{margin-top:12px;font-size:var(--fs-16);color:var(--kaya-2)}
+
+/* Vizyon / misyon */
+.vm{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,72px);border-top:1px solid var(--cizgi);padding-top:28px}
+@media (max-width:860px){.vm{grid-template-columns:1fr}}
+.vm h3{font-size:var(--fs-16);font-stretch:106%;color:var(--cevher-koyu);margin-bottom:12px}
+.vm__text{font-stretch:106%;font-weight:600;font-size:clamp(1.25rem,2.2vw,1.75rem);line-height:1.3;max-width:34ch}
+.vm div:last-child .vm__text{font-size:clamp(1.125rem,1.7vw,1.375rem);font-weight:500;line-height:1.45;max-width:52ch}
+.icmi{margin-top:clamp(40px,6vw,72px);border-top:1px solid var(--cizgi);padding-top:28px;max-width:var(--measure)}
+
+/* Üyeler: metin listesi, logo yok */
+.members{list-style:none;margin:0;padding:0;columns:3 260px;column-gap:32px;border-top:1px solid var(--cizgi)}
+.members li{break-inside:avoid;padding:12px 0;border-bottom:1px solid var(--cizgi);font-size:var(--fs-16);font-weight:500}
+.members li > span{display:block;font-size:var(--fs-14);font-stretch:85%;font-weight:400;color:var(--kaya-2)}
+.members li > span.tbc{display:table;margin-top:4px}
+.members a{color:var(--kaya)}
+.members a:hover{color:var(--cevher-koyu)}
+
+/* Üyelik ilkeleri: sıralı değil, düz liste */
+.principles{list-style:none;margin:0;padding:0;border-top:1px solid #3A4A55}
+.principles li{padding:16px 0 16px 24px;border-bottom:1px solid #3A4A55;position:relative;font-size:var(--fs-18)}
+.principles li::before{content:"";position:absolute;left:0;top:1.35em;width:10px;height:10px;background:var(--cevher);transform:rotate(45deg)}
+
+/* 2. tur: fotoğraflı kapak, tutum bandı, zaman çizgisi, üye duvarı */
+.hero--foto--hakkimizda .lead .tbc{color:#fff}
+.hero--foto .on-page{border-top-color:rgba(255,255,255,.22)}
+.hero--foto .on-page a{color:#fff}
+.hero--foto .on-page a:hover{color:#F0C97A}
+
+.foto-bant--tutum{min-height:clamp(560px,90vh,860px)}
+.foto-bant--tutum::after{background:linear-gradient(to right,rgba(13,19,23,.94) 0%,rgba(13,19,23,.78) 50%,rgba(13,19,23,.25) 100%),linear-gradient(to top,rgba(13,19,23,.8),rgba(13,19,23,0) 40%)}
+@media (max-width:760px){.foto-bant--tutum::after{background:linear-gradient(to top,rgba(13,19,23,.96) 0%,rgba(13,19,23,.82) 60%,rgba(13,19,23,.5) 100%)}}
+.foto-bant--tutum > img{object-position:70% 40%}
+.foto-bant--tutum .quote-hook{margin:0;border-left-color:var(--cevher)}
+.foto-bant--tutum .quote-hook__lead{color:#D5DDE2}
+.foto-bant--tutum .quote-hook__big{color:#fff;font-stretch:118%}
+.foto-bant--tutum .quote-hook figcaption{color:#C9D3D9}
+.foto-bant--tutum .quote-hook figcaption b{color:#fff}
+
+.zaman-cizgisi{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;position:relative}
+.zaman-cizgisi::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:linear-gradient(to right,var(--cevher),var(--liken))}
+.zaman-cizgisi li{position:relative;padding:36px 22px 0 0}
+.zaman-cizgisi li::before{content:"";position:absolute;left:0;top:2px;width:16px;height:16px;background:var(--kuvars);border:3px solid var(--cevher);transform:rotate(45deg)}
+.zaman__yil{font-stretch:125%;font-weight:760;font-size:var(--fs-22);color:var(--kaya);margin:0 0 8px;line-height:1.1}
+.zaman__yil .tbc{display:inline-block;font-size:var(--fs-14);font-stretch:85%;font-weight:400;margin-top:4px}
+.zaman-cizgisi h3{font-size:var(--fs-18);margin-bottom:6px}
+.zaman-cizgisi p:last-child{font-size:var(--fs-16);color:var(--kaya-2)}
+@media (max-width:960px){
+  .zaman-cizgisi{grid-template-columns:1fr}
+  .zaman-cizgisi::before{left:7px;right:auto;top:0;bottom:0;width:2px;height:auto;background:linear-gradient(to bottom,var(--cevher),var(--liken))}
+  .zaman-cizgisi li{padding:0 0 28px 40px}
+}
+
+.members{columns:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;border-top:0}
+.members li{position:relative;padding:20px 18px 16px;border:1px solid var(--cizgi);border-radius:2px;background:#fff;min-height:118px;display:flex;flex-direction:column;justify-content:flex-end;font-stretch:106%;font-weight:600;font-size:var(--fs-16);line-height:1.3;transition:border-color .2s,transform .2s}
+.members li::before{content:"";position:absolute;left:18px;top:18px;width:12px;height:12px;background:var(--cevher);transform:rotate(45deg)}
+.members li:nth-child(3n+2)::before{background:var(--liken)}
+.members li:nth-child(3n)::before{background:var(--toprak)}
+.members li:hover{border-color:var(--kaya);transform:translateY(-2px)}
+.members li > span{margin-top:6px}
+.members a::after{content:"";position:absolute;inset:0}
+.members a:focus-visible{outline:none}
+.members li:focus-within{outline:3px solid var(--cevher);outline-offset:2px}

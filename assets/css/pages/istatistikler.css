@@ -1,0 +1,76 @@
+/* İstatistikler sayfası. Ortak bileşenler amd.css'te. */
+
+/* Kanca: büyük rakam + Türkiye üretim grafiği. Gradyan yok, kutu yok; yalnızca tipografi. */
+.stat-hook{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,4vw,56px);align-items:start;margin-top:clamp(28px,4vw,48px);padding-top:28px;border-top:1px solid var(--kaya)}
+@media (max-width:960px){.stat-hook{grid-template-columns:1fr}}
+.headline-number__label{font-size:var(--fs-16);color:var(--kaya-2);margin-bottom:6px}
+.headline-number .headline-number__value{font-stretch:112%;font-weight:400;font-size:var(--fs-28);line-height:1;margin:0 0 20px;color:var(--kaya)}
+.headline-number__value b{display:block;font-weight:750;font-size:clamp(5rem,11vw,9rem);letter-spacing:-.03em;line-height:.9;margin:4px 0 6px}
+.headline-number p{font-size:var(--fs-16)}
+
+.stat-nav{padding-block:0}
+.stat-nav ul{list-style:none;margin:0;padding:14px 0;display:flex;flex-wrap:wrap;gap:6px 24px;border-top:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi);font-size:var(--fs-16)}
+
+/* Grafik ızgarası */
+.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:start}
+@media (max-width:960px){.charts{grid-template-columns:1fr}}
+.chart{margin:0}
+.chart__title{font-size:var(--fs-18);font-stretch:106%;margin:0 0 4px}
+.chart figcaption{margin:0 0 14px}
+.chart figcaption p{margin:0 0 4px;font-size:var(--fs-14);font-stretch:85%;color:var(--kaya-2);line-height:1.45}
+.chart figcaption .chart__unit{font-size:var(--fs-16);font-stretch:100%;color:var(--kaya)}
+.chart figcaption .chart__dl{margin-top:8px;font-size:var(--fs-16);font-stretch:100%}
+.key{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin:0 6px 0 4px}
+.key--cevher{background:var(--cevher)}
+
+/* SVG metinleri: kullanıcı birimi ekranda ~13px kalsın diye kırılım noktalarına göre */
+.chart svg{overflow:visible}
+.chart svg text{font-family:var(--font);fill:var(--kaya-2);font-size:var(--fs-d);font-stretch:90%}
+.chart svg text.val{fill:var(--kaya);font-weight:650;font-stretch:100%}
+.chart svg text.cat{fill:var(--kaya)}
+@media (max-width:960px){.chart svg text{font-size:var(--fs-t)}}
+@media (max-width:600px){.chart svg text{font-size:var(--fs-m)}.chart{padding:14px}}
+.chart .bar:hover .v{opacity:.8}
+
+.chart-aside{padding:4px 0 0;border-top:3px solid var(--kaya);font-size:var(--fs-16)}
+.chart-aside h3{font-size:var(--fs-18);margin:14px 0 8px}
+.chart-aside p{color:var(--kaya-2)}
+
+/* Devlet hakkı tablosu */
+.table-wrap{overflow-x:auto}
+.data-table{border-collapse:collapse;width:100%;max-width:560px;font-size:var(--fs-16);background:#fff;font-variant-numeric:tabular-nums}
+.data-table caption{text-align:left;font-weight:650;font-stretch:106%;padding-bottom:10px}
+.data-table th,.data-table td{padding:9px 14px;border-bottom:1px solid var(--cizgi);text-align:left}
+.data-table thead th{border-bottom:2px solid var(--kaya);font-size:var(--fs-14);font-stretch:85%;color:var(--kaya-2);font-weight:600}
+.data-table tbody th{font-weight:400}
+.data-table td{text-align:right;width:40%}
+.data-table thead th:last-child{text-align:right}
+.data-table tr.is-current{background:#F6EEDF}
+.data-table tr.is-current th,.data-table tr.is-current td{font-weight:700;box-shadow:inset 0 0 0 0}
+.data-table tr.is-current th{border-left:4px solid var(--cevher)}
+.dh-now{display:inline-block;margin-left:8px;font-size:var(--fs-14);font-stretch:85%;font-weight:400;color:var(--cevher-koyu)}
+.dh-note{border-top:3px solid var(--cevher);padding-top:16px}
+.dh-note__label{font-size:var(--fs-14);font-stretch:85%;color:var(--kaya-2);margin-bottom:0}
+.dh-note .dh-note__value{font-stretch:112%;font-weight:750;font-size:clamp(2.75rem,5vw,var(--fs-56));line-height:1;margin:4px 0 16px}
+.dh-note p{font-size:var(--fs-16)}
+
+/* 2. tur: sinematik kapak — 550 ton fotoğrafın üzerinde */
+.hero--foto--stat{min-height:clamp(600px,90vh,900px)}
+.stat-hero__grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:end}
+@media (max-width:900px){.stat-hero__grid{grid-template-columns:1fr}}
+.hero--foto--stat h1{max-width:12ch;font-size:clamp(2.25rem,5.4vw,4.75rem)}
+.hero--foto .headline-number{border-top:3px solid var(--cevher);padding-top:16px}
+.hero--foto .headline-number__label{color:#E3E9EC}
+.hero--foto .headline-number .headline-number__value{color:#fff}
+.hero--foto .headline-number__value b{color:#F0C97A;font-stretch:125%;font-size:clamp(6rem,15vw,12rem)}
+.hero--foto .headline-number p{color:#E3E9EC}
+.hero--foto .headline-number .source{color:#C9D3D9}
+.stat-acilis{padding-top:clamp(40px,5vw,72px);padding-bottom:0}
+.stat-acilis .chart{max-width:1000px}
+
+/* Çubuklar görünür olunca bir kez büyür (JS: foto-bant.js → .is-inview; azaltılmış harekette statik) */
+.js-gorunur .chart[data-gorunur] .bar .v{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0)}
+.js-gorunur .chart[data-gorunur].chart--yatay .bar .v{transform-origin:0 50%;transform:scaleX(0)}
+.js-gorunur .chart[data-gorunur].is-inview .bar .v{transform:none;transition:transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0) * 35ms)}
+@media (prefers-reduced-motion:reduce){.js-gorunur .chart[data-gorunur] .bar .v{transform:none!important}}
+.foto-bant .foto-bant__fact + .source{margin-top:14px}

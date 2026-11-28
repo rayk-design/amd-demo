@@ -1,0 +1,107 @@
+/* ==========================================================================
+   Fotoğraflı kapak ve fotoğraf bandı — AMD demo, 2. tur
+   WP: kapak bloğu (core/cover) deseni
+   - .hero--foto  → "amd/kapak-foto" deseni: core/cover (tam genişlik, görsel ya da
+     video arka plan, koyu kaplama %70+) içinde core/group: breadcrumb (Yoast/
+     core/navigation), core/heading h1, core/paragraph .lead, core/image figcaption.
+   - .foto-bant   → "amd/foto-bant" deseni: core/cover (minHeight 360–640px) içinde
+     core/quote ya da core/paragraph; alt satırda kaynaklı figcaption.
+   - .foto-bant--baslik → kategori başlığı (SSS konu bantları): kısa core/cover + h3.
+   Bağımsız dosya: amd.css'teki değişkenleri kullanır, onu değiştirmez.
+   Hareket: Ken Burns (kapak) ve kaydırmaya bağlı hafif paralaks (bant);
+   prefers-reduced-motion'da kapalı, son durum statik.
+   ========================================================================== */
+
+/* ---------- Kapak (hero) ---------- */
+.hero--foto{position:relative;isolation:isolate;overflow:hidden;background:#11181D;color:#fff;
+  min-height:clamp(520px,82vh,860px);display:flex;flex-direction:column;justify-content:flex-end}
+.hero--foto__media{position:absolute;inset:0;margin:0;z-index:-1}
+.hero--foto__media img,.hero--foto__media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+.hero--foto__media img{animation:foto-kenburns 22s cubic-bezier(.2,.6,.3,1) both;transform-origin:var(--odak,50% 50%)}
+.hero--foto__media::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(to top,rgba(13,19,23,.96) 0%,rgba(13,19,23,.82) 32%,rgba(13,19,23,.45) 62%,rgba(13,19,23,.30) 100%),
+    linear-gradient(to right,rgba(13,19,23,.70) 0%,rgba(13,19,23,0) 70%)}
+.hero--foto__inner{position:relative;width:100%;padding-top:clamp(96px,14vh,160px);padding-bottom:clamp(76px,9vw,112px)}
+.hero--foto .breadcrumb,.hero--foto .breadcrumb a{color:#D5DDE2}
+.hero--foto .breadcrumb li+li::before{color:#8C9BA5}
+.hero--foto__kicker{font-size:var(--fs-16);font-stretch:100%;font-weight:600;color:#E6B866;margin:0 0 14px}
+.hero--foto h1{color:#fff;font-stretch:125%;font-weight:760;font-size:clamp(2.25rem,6.4vw,5.75rem);line-height:1.0;letter-spacing:-.02em;max-width:16ch;margin-bottom:.35em;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero--foto .lead{color:#E3E9EC;max-width:52ch;font-size:clamp(1.125rem,1.7vw,1.5rem)}
+.hero--foto a:not(.btn){color:#F0C97A}
+.hero--foto .btn{background:var(--cevher);border-color:var(--cevher);color:var(--kaya)}
+.hero--foto .btn:hover{background:#DDA442}
+.hero--foto .btn--ghost{background:transparent;color:#fff;border-color:#9AA9B2}
+.hero--foto .btn--ghost:hover{background:rgba(255,255,255,.08)}
+.hero--foto .tbc{background:rgba(200,144,46,.22);border-bottom-color:#E6B866;color:#fff}
+.hero--foto__caption{position:absolute;right:0;bottom:0;left:0;z-index:1;margin:0;max-width:none;
+  padding:10px var(--gutter) 14px;font-size:var(--fs-14);font-stretch:85%;line-height:1.4;color:#D5DDE2;text-align:right}
+.hero--foto__caption b{color:#fff;font-weight:600}
+.hero--foto__caption a{color:#E6B866}
+@media (max-width:700px){
+  .hero--foto{min-height:clamp(480px,88svh,720px)}
+  .hero--foto h1{font-size:clamp(2.1rem,9.6vw,2.5rem);max-width:none}
+  .hero--foto__caption{text-align:left}
+  .hero--foto__media::after{background:linear-gradient(to top,rgba(13,19,23,.97) 0%,rgba(13,19,23,.88) 45%,rgba(13,19,23,.66) 75%,rgba(13,19,23,.55) 100%)}
+}
+@keyframes foto-kenburns{from{transform:scale(1.12)}to{transform:scale(1.0)}}
+
+/* ---------- Fotoğraf bandı ---------- */
+.foto-bant{position:relative;isolation:isolate;overflow:hidden;margin:0;background:#11181D;color:#fff;
+  min-height:clamp(340px,58vh,640px);display:flex;flex-direction:column;justify-content:flex-end}
+.foto-bant > img,.foto-bant__media{position:absolute;inset:-9% 0;width:100%;height:118%;object-fit:cover;max-width:none;z-index:-1}
+.foto-bant::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(to top,rgba(13,19,23,.94) 0%,rgba(13,19,23,.66) 40%,rgba(13,19,23,.12) 85%)}
+.foto-bant__inner{position:relative;width:100%;padding-top:clamp(80px,12vw,160px);padding-bottom:clamp(64px,7vw,96px)}
+.foto-bant__quote{font-stretch:112%;font-weight:700;font-size:clamp(1.6rem,3.6vw,3rem);line-height:1.1;letter-spacing:-.015em;max-width:22ch;margin:0;color:#fff;text-wrap:balance}
+.foto-bant__fact{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin:0}
+.foto-bant__fact b{font-stretch:125%;font-weight:760;font-size:clamp(3rem,8vw,6.5rem);line-height:.9;letter-spacing:-.03em;color:#F0C97A}
+.foto-bant__fact span{font-size:clamp(1.05rem,1.6vw,1.375rem);max-width:30ch;color:#E3E9EC}
+.foto-bant .source{color:#C9D3D9;margin-top:14px}
+.foto-bant a{color:#F0C97A}
+.foto-bant__caption{position:absolute;left:0;right:0;bottom:0;margin:0;max-width:none;padding:10px var(--gutter) 14px;font-size:var(--fs-14);font-stretch:85%;line-height:1.4;color:#D5DDE2;text-align:right}
+.foto-bant__caption b{color:#fff;font-weight:600}
+@media (max-width:700px){.foto-bant__caption{text-align:left}}
+
+/* Kategori başlığı bandı (kısa) */
+.foto-bant--baslik{min-height:clamp(200px,28vw,300px);border-radius:2px}
+.foto-bant--baslik .foto-bant__inner{padding:clamp(56px,8vw,96px) clamp(20px,3vw,36px) 6px}
+.foto-bant--baslik h3{color:#fff;font-stretch:125%;font-size:clamp(1.6rem,3.2vw,2.5rem);margin:0 0 6px}
+.foto-bant--baslik p{margin:0;color:#E3E9EC;font-size:var(--fs-16)}
+.foto-bant--baslik .foto-bant__inner{padding-bottom:6px}
+.foto-bant--baslik .foto-bant__caption{position:relative;padding:6px clamp(20px,3vw,36px) 12px}
+.foto-bant--baslik::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--katman,var(--cevher));z-index:1}
+
+/* Kaydırmaya bağlı hafif paralaks (destekleyen tarayıcılarda, JS yok) */
+@supports (animation-timeline: view()){
+  @media (prefers-reduced-motion:no-preference){
+    .foto-bant > img,.foto-bant__media{animation:foto-paralaks linear both;animation-timeline:view();animation-range:cover}
+  }
+}
+@keyframes foto-paralaks{from{transform:translateY(-6%)}to{transform:translateY(6%)}}
+
+@media (prefers-reduced-motion:reduce){
+  .hero--foto__media img,.foto-bant > img,.foto-bant__media{animation:none!important;transform:none!important}
+  .foto-bant > img,.foto-bant__media{inset:0;height:100%}
+}
+/* JS: mobil ve azaltılmış harekette video kaldırılır, poster görseli kalır */
+.hero--foto__media video{z-index:0}
+
+/* ---------- QA v2: kapakta ikinci sütun (video, çizim) ve koyu zemin uyarlamaları ----------
+   WP: core/cover içinde core/columns (7/5). Basın, Öğretmenler için, Kaynaklar ve yöntem. */
+.hero--foto__grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,64px);align-items:end}
+@media (max-width:860px){.hero--foto__grid{grid-template-columns:1fr}}
+.hero--foto__yan{background:rgba(13,19,23,.62);padding:10px;border:1px solid rgba(255,255,255,.16);border-radius:2px}
+.hero--foto__yan figure,.hero--foto__yan .media-hook{margin:0}
+.hero--foto .media-caption,.hero--foto__yan figcaption{color:#C9D3D9;margin:8px 2px 0;font-size:var(--fs-14);font-stretch:85%}
+.hero--foto .notice{background:rgba(13,19,23,.66);border-left-color:var(--cevher);color:#E3E9EC}
+.hero--foto .chip{background:rgba(255,255,255,.14);color:#fff}
+.hero--foto .small{color:#C9D3D9}
+.hero--foto__grid h1{font-size:clamp(2.25rem,5.2vw,4.5rem);line-height:1.04;max-width:15ch;text-wrap:balance}
+@media (max-width:700px){.hero--foto__grid h1{font-size:clamp(2.1rem,9.6vw,2.5rem)}}
+/* QA v2: mobilde tüm kapaklar aynı (güçlü) kaplamayı kullanır; sayfa özel yatay kaplamalar yalnızca masaüstünde */
+@media (max-width:700px){
+  .hero--foto[class*="hero--foto--"] .hero--foto__media::after{background:linear-gradient(to top,rgba(13,19,23,.97) 0%,rgba(13,19,23,.88) 45%,rgba(13,19,23,.66) 75%,rgba(13,19,23,.55) 100%)}
+}
+/* QA v2: kategori bandında metin her zaman okunur */
+.foto-bant--baslik::after{background:linear-gradient(to top,rgba(13,19,23,.95) 0%,rgba(13,19,23,.8) 50%,rgba(13,19,23,.4) 100%)}

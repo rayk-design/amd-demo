@@ -1,0 +1,44 @@
+/* Kaynaklar ve yöntem. WP: sayfa şablonu; kaynakça = "amd_kaynak" CPT arşivi deseni, teyit listesi = core/columns deseni */
+
+.ky-fig{margin:0}
+.ky-fig svg{width:100%;height:auto;border-radius:2px}
+.ky-fig figcaption{margin-top:8px}
+.ky-doc{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(32px,5vw,72px);padding-block:clamp(24px,4vw,48px) var(--section)}
+.toc__title{font-size:var(--fs-14);font-stretch:85%;color:var(--kaya-2);margin-bottom:8px}
+.ky-toc{align-self:start}
+@media (max-width:960px){.ky-doc{grid-template-columns:1fr}.ky-toc{position:static;border:1px solid var(--cizgi);padding:16px 18px 12px;background:#fff}}
+.ky-main{min-width:0}
+.ky-sec{padding-bottom:clamp(48px,6vw,80px);margin-bottom:clamp(48px,6vw,80px);border-bottom:1px solid var(--cizgi);scroll-margin-top:96px}
+.ky-sec:last-child{border-bottom:0}
+.ky-sec h2{font-size:clamp(1.75rem,3vw,var(--fs-44))}
+.answer{font-size:clamp(1.1rem,1.5vw,var(--fs-22));line-height:1.5}
+
+.ky-steps{counter-reset:s;list-style:none;padding:0;margin:24px 0;border-top:1px solid var(--cizgi);max-width:var(--measure)}
+.ky-steps li{counter-increment:s;position:relative;padding:14px 0 14px 48px;border-bottom:1px solid var(--cizgi)}
+.ky-steps li::before{content:counter(s);position:absolute;left:0;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cevher);color:var(--kaya);font-weight:700;display:grid;place-items:center;font-size:var(--fs-16)}
+
+.ky-marks{margin:20px 0 0;border-top:1px solid var(--cizgi);max-width:var(--measure)}
+.ky-marks > div{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--cizgi);align-items:start}
+.ky-marks dt .source,.ky-marks dt .notice,.ky-marks dt .notice p{margin:0}
+.ky-marks dd{margin:0;font-size:var(--fs-16)}
+@media (max-width:640px){.ky-marks > div{grid-template-columns:1fr;gap:6px}}
+
+.bib-cat{margin-top:36px;scroll-margin-top:96px}
+.bib-cat h3{display:flex;align-items:center;gap:10px;font-size:var(--fs-22)}
+.bib__count{font-size:var(--fs-14);font-weight:600;background:var(--gang);border-radius:999px;padding:2px 10px;font-stretch:100%}
+.bib{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid var(--cizgi)}
+.bib li{padding:14px 0 14px 16px;border-bottom:1px solid var(--cizgi);border-left:4px solid var(--gang);font-size:var(--fs-16);line-height:1.5}
+#kaynak-resmi .bib li{border-left-color:#5D6670}
+#kaynak-uluslararasi .bib li{border-left-color:#6E93A8}
+#kaynak-sektor .bib li{border-left-color:#8B6A4E}
+#kaynak-akademik .bib li{border-left-color:#4F7356}
+#kaynak-amd .bib li{border-left-color:#C8902E}
+.bib__who{font-weight:650;font-stretch:104%}
+.bib__note{color:var(--kaya-2)}
+.bib__used{display:block;margin-top:4px;font-size:var(--fs-14);font-stretch:85%;color:var(--kaya-2)}
+
+.teyit{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px 40px;margin-top:24px}
+.teyit__grp{border-top:3px solid var(--cevher);padding-top:12px}
+.teyit__grp h3{font-size:var(--fs-18);margin-bottom:8px}
+.teyit__grp ul{margin:0 0 16px;padding-left:1.1em;font-size:var(--fs-16)}
+.teyit__grp li{margin-bottom:8px}

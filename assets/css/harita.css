@@ -1,0 +1,90 @@
+/* ==========================================================================
+   .harita — etkileşimli Türkiye haritası (statik inline SVG + HTML işaretler)
+   WP: "amd/harita" blok deseni → Custom HTML/Group bloğu; il sınırları SVG'si
+   tema dosyası olarak gömülür, maden verisi <script type="application/json">
+   içinde (ileride amd_maden CPT'sinden üretilebilir). harita.js ile çalışır.
+   Erişilebilirlik: işaretler gerçek <button>; her işaretin adı durumunu da
+   söyler; durum yalnızca renkle değil şekille de ayrılır; tam tablo alternatifi
+   haritanın hemen altında.
+   ========================================================================== */
+.harita{--h-zemin:#1F2B33;--h-il:#2E3D47;--h-il-maden:#41535F;--h-il-hover:#566B78;--h-cizgi:#1F2B33;
+  background:var(--h-zemin);color:#E9EDEF;border-radius:2px;padding:clamp(16px,2.5vw,32px);margin:28px 0 16px;
+  display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(14px,2vw,24px);align-items:start}
+.harita__bas{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px}
+.harita__bas h3{color:#fff;margin:0;font-size:var(--fs-22,1.375rem)}
+.harita__lejant{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:var(--fs-14,.875rem);color:#C9D2D8}
+.harita__lejant li{display:inline-flex;align-items:center;gap:8px;margin:0}
+.harita__lejant .sekil{position:relative;display:inline-block;width:14px;height:14px}
+
+.harita__sahne{position:relative;margin:0 auto;width:100%;max-width:1060px}
+.harita__svg{display:block;width:100%;height:auto}
+.harita__il{fill:var(--h-il);stroke:var(--h-cizgi);stroke-width:.9;stroke-linejoin:round;transition:fill .2s}
+.harita__il--maden{fill:var(--h-il-maden);cursor:pointer}
+.harita__il--maden:hover,.harita__il.is-aktif{fill:var(--h-il-hover)}
+.harita__il.is-secili{fill:#6B5530;stroke:var(--cevher,#C8902E);stroke-width:1.6}
+
+/* İşaretler: görünür şekil 14px, dokunma alanı 28px */
+.harita__isaret{position:absolute;width:28px;height:28px;margin:-14px 0 0 -14px;padding:0;border:0;background:transparent;cursor:pointer;display:grid;place-items:center;border-radius:50%;z-index:1}
+.harita__isaret span,.sekil{display:block;width:14px;height:14px;box-sizing:border-box;transition:transform .15s}
+.harita__isaret:hover span,.harita__isaret[aria-pressed="true"] span{transform:scale(1.35)}
+.harita__isaret[aria-pressed="true"]{z-index:2}
+.harita__isaret[aria-pressed="true"]::after{content:"";position:absolute;inset:1px;border-radius:50%;border:2px solid #fff;pointer-events:none}
+.harita__isaret:focus-visible{outline:3px solid var(--cevher,#C8902E);outline-offset:0}
+/* Durum şekilleri (renk + şekil) */
+.harita__isaret--calisiyor span,.sekil--calisiyor{border-radius:50%;background:var(--cevher,#C8902E);border:2px solid #1F2B33}
+.harita__isaret--kapandi span,.sekil--kapandi{border-radius:50%;background:#1F2B33;border:3px solid #E9EDEF}
+.harita__isaret--calismiyor span,.sekil--calismiyor{background:#E9EDEF;border:2px solid #1F2B33;border-radius:1px}
+.harita__isaret--tasiniyor span,.sekil--tasiniyor{background:#9CC3A3;border:2px solid #1F2B33;transform:rotate(45deg) scale(.85)}
+.harita__isaret--tasiniyor:hover span,.harita__isaret--tasiniyor[aria-pressed="true"] span{transform:rotate(45deg) scale(1.2)}
+.harita__isaret.is-soluk span{opacity:.35}
+
+.harita__not{margin:0;font-size:var(--fs-14,.875rem);font-stretch:85%;color:#B9C4CB;line-height:1.45;max-width:none}
+.harita__not a{color:#E6B866}
+
+/* Bilgi paneli */
+.harita__panel{background:#26343D;border-top:3px solid var(--cevher,#C8902E);padding:20px 24px 22px;min-height:230px}
+@media (min-width:760px){
+  .harita__panel:has(> img){display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:28px;align-content:start}
+  .harita__panel:has(> img) > *{grid-column:2}
+  .harita__panel:has(> img) > img{grid-column:1;grid-row:1 / span 8;margin:0;align-self:start}
+  .harita__ozet{grid-template-columns:repeat(4,1fr)}
+}
+.harita__panel h4{color:#fff;font-size:var(--fs-22,1.375rem);font-stretch:112%;margin:2px 0 12px;line-height:1.15}
+.harita__panel p{font-size:var(--fs-16,1rem);color:#D6DEE3}
+.harita__panel .harita__ust{font-size:var(--fs-14,.875rem);font-stretch:85%;color:#B9C4CB;margin:0}
+.harita__panel img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:2px;margin:0 0 12px;background:#3A4A55}
+.harita__panel dl{margin:0 0 12px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:var(--fs-16,1rem)}
+.harita__panel dt{color:#B9C4CB;font-stretch:85%}
+.harita__panel dd{margin:0;color:#fff}
+.harita__panel dd .sekil{display:inline-block;vertical-align:-1px;margin-right:8px;width:12px;height:12px}
+.harita__panel .source{color:#B9C4CB}
+.harita__panel a{color:#E6B866}
+.harita__liste{list-style:none;margin:0 0 12px;padding:0;border-top:1px solid #3A4A55}
+.harita__liste li{margin:0;border-bottom:1px solid #3A4A55}
+.harita__liste button{all:unset;box-sizing:border-box;display:flex;width:100%;align-items:center;gap:10px;padding:10px 4px;cursor:pointer;font-size:var(--fs-16,1rem);color:#fff}
+.harita__liste button:hover{background:#2E3D47}
+.harita__liste button:focus-visible{outline:3px solid var(--cevher,#C8902E);outline-offset:-3px}
+.harita__liste small{margin-left:auto;color:#B9C4CB;font-stretch:85%;font-size:var(--fs-14,.875rem)}
+.harita__ozet{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 16px;margin:4px 0 14px}
+.harita__ozet b{display:block;font-size:var(--fs-28,1.75rem);font-stretch:112%;color:#fff;line-height:1.1}
+.harita__ozet span{font-size:var(--fs-14,.875rem);color:#C9D2D8}
+
+@media (max-width:520px){
+  .harita{padding:14px 10px 16px;margin-inline:calc(-1 * var(--gutter,20px));border-radius:0}
+  .harita__bas{padding-inline:6px}
+  .harita__isaret{width:24px;height:24px;margin:-12px 0 0 -12px}
+  .harita__isaret span{width:11px;height:11px}
+  .harita__isaret--kapandi span{border-width:2px}
+  .harita__panel{padding:16px}
+  .harita__not{padding-inline:6px}
+}
+@media (prefers-reduced-motion:reduce){.harita__il,.harita__isaret span{transition:none}}
+/* Dar ekran: harita okunur büyüklükte kalsın, yatay kaydırılsın */
+.harita__kaydir-not{display:none}
+@media (max-width:620px){
+  .harita__kaydir{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;margin-inline:-10px;padding-inline:10px}
+  .harita__sahne{width:640px;max-width:none}
+  .harita__kaydir-not{display:block;margin:-6px 0 0;font-size:var(--fs-14,.875rem);font-stretch:85%;color:#B9C4CB;padding-inline:6px}
+  .harita__isaret{width:28px;height:28px;margin:-14px 0 0 -14px}
+  .harita__isaret span{width:13px;height:13px}
+}

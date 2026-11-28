@@ -1,0 +1,64 @@
+/* Maden Masası — sayfaya özel stiller */
+.media-hook__thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}
+.media-hook__label{position:absolute;left:14px;top:14px;z-index:1;background:var(--kuvars);color:var(--kaya);font-size:var(--fs-14);font-weight:600;padding:4px 12px;border-radius:999px}
+.hero--page .grid-5-7,.hero--page.grid-5-7{align-items:center}
+
+/* Format: üç aşama */
+.format{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--cizgi);counter-reset:adim}
+.format li{padding:28px 28px 8px 24px;border-right:1px solid var(--cizgi);counter-increment:adim}
+.format li:first-child{padding-left:0}
+.format li:last-child{border-right:0}
+.format__step{font-size:var(--fs-14);font-stretch:85%;font-weight:600;color:var(--cevher-koyu);margin-bottom:8px}
+.format__step::before{content:counter(adim) ". "}
+.format h3{font-size:var(--fs-22)}
+.format li > p:last-child{font-size:var(--fs-16);color:var(--kaya-2)}
+@media (max-width:860px){.format{grid-template-columns:1fr}.format li{border-right:0;padding-left:0;border-bottom:1px solid var(--cizgi)}}
+
+/* Sıradaki bölüm */
+.next{margin:0;border-top:1px solid var(--cizgi)}
+.next > div{display:grid;grid-template-columns:160px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--cizgi)}
+@media (max-width:520px){.next > div{grid-template-columns:1fr;gap:4px}}
+.next dt{font-size:var(--fs-14);font-stretch:85%;font-weight:600;color:var(--kaya-2)}
+.next dd{margin:0}
+
+/* Arşiv */
+.episodes{list-style:none;margin:0;padding:0}
+.episodes .media-hook__play{width:56px;height:56px}
+.episodes .media-hook__play svg{width:20px;height:20px}
+.episode__channel{margin-top:8px!important;font-size:var(--fs-14)!important;font-stretch:85%}
+
+/* Form */
+.form .optional{font-weight:400;color:var(--kaya-2)}
+.form .check{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;align-items:start}
+.form .check input{width:20px;height:20px;margin:3px 0 0;accent-color:var(--kaya)}
+.form .check label{font-weight:400;margin:0;font-size:var(--fs-16)}
+.form .form-status:not([hidden]){background:var(--gang);border-left:4px solid var(--liken);padding:12px 16px}
+
+/* 2. tur: stüdyo havasında koyu kapak */
+.hero--foto--studyo{min-height:clamp(560px,84vh,840px)}
+.hero--foto--studyo .hero--foto__media::after{background:linear-gradient(to right,rgba(13,19,23,.88) 0%,rgba(13,19,23,.55) 40%,rgba(13,19,23,.15) 75%),linear-gradient(to top,rgba(13,19,23,.92) 0%,rgba(13,19,23,0) 35%)}
+.mm-hero{align-items:center}
+.hero--foto--studyo h1{max-width:10ch}
+.hero--foto .media-hook{box-shadow:0 40px 80px -30px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.14)}
+.hero--foto .media-hook__thumb{opacity:.85}
+.hero--foto .media-caption{color:#C9D3D9;margin-top:12px}
+.hero--foto .media-caption b{color:#fff}
+
+/* Sıradaki bölüm: geri sayım kartı (yer tutucu) */
+.siradaki-kart{background:var(--kaya);color:#E9EDEF;border-radius:2px;padding:clamp(22px,3vw,36px);border-top:6px solid var(--cevher)}
+.siradaki-kart__etiket{font-size:var(--fs-16);font-weight:600;color:#fff;margin-bottom:14px}
+.siradaki-kart .tbc{background:rgba(200,144,46,.22);border-bottom-color:#E6B866;color:#fff;font-weight:400}
+.geri-sayim{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.geri-sayim span{display:flex;flex-direction:column;align-items:flex-start;background:#28363F;border-radius:2px;padding:14px 16px;font-size:var(--fs-14);font-stretch:85%;color:#B9C4CB}
+.geri-sayim b{font-stretch:125%;font-weight:760;font-size:clamp(2.25rem,5vw,3.5rem);line-height:1;color:#F0C97A;letter-spacing:-.02em;margin-bottom:4px}
+.geri-sayim__metin{color:#B9C4CB;font-size:var(--fs-16)}
+.siradaki-kart .next{border-top-color:#3A4A55;margin-bottom:20px}
+.siradaki-kart .next > div{border-bottom-color:#3A4A55}
+.siradaki-kart .next dt{color:#B9C4CB}
+.siradaki-kart a:not(.btn){color:#E6B866}
+
+/* Arşiv: küçük resimler tam opak, üzerine gelince hafif yakınlaşma */
+.episodes .media-hook__thumb{opacity:1;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.episode:hover .media-hook__thumb{transform:scale(1.04)}
+.episodes .media-hook::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(13,19,23,.45),rgba(13,19,23,0) 60%);pointer-events:none}
+.hero--foto .media-caption{background:rgba(13,19,23,.78);padding:8px 12px;border-radius:2px}

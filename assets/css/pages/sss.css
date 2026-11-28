@@ -1,0 +1,62 @@
+/* sss.html — sayfaya özel. Ortak bileşenler amd.css'te. */
+.hero--page .grid-7-5{align-items:end}
+.most-asked{margin-top:28px;border-top:1px solid var(--cizgi);padding-top:16px;max-width:60ch}
+.most-asked__title{font-size:var(--fs-16);font-stretch:106%;margin:0 0 8px}
+.most-asked ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.most-asked a{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--gang);color:var(--kaya);text-decoration:none;font-size:var(--fs-16)}
+.most-asked a:hover{background:#D7DCDE;text-decoration:underline}
+
+/* Konu kesiti: soru sayısına göre katman bantları (karot konsepti) */
+.konu-kesit{background:var(--gang);border-radius:2px;padding:22px 24px 14px}
+.konu-kesit__title{font-size:var(--fs-18);font-stretch:106%;margin:0 0 12px}
+.konu-kesit ol{list-style:none;margin:0 0 10px;padding:0;border-top:1px solid var(--cizgi)}
+.konu-kesit li{border-bottom:1px solid var(--cizgi)}
+.konu-kesit a{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:14px;align-items:center;padding:8px 4px 8px 0;color:var(--kaya);text-decoration:none;font-size:var(--fs-16)}
+.konu-kesit a:hover{background:#D7DCDE}
+.konu-kesit a:hover .konu__ad{text-decoration:underline}
+.konu__bant{display:block;height:14px;width:calc(var(--oran) * 100%);min-width:14px;background:var(--katman);border-radius:1px}
+.konu__sayi{font-size:var(--fs-14);font-stretch:85%;color:var(--kaya-2);white-space:nowrap}
+.konu-kesit .small{margin:0}
+
+/* Liste */
+.section--sss{padding-top:clamp(32px,4vw,56px)}
+.faq-wrap{max-width:880px}
+.faq-tools{display:grid;grid-template-columns:1fr;gap:12px}
+.faq-tools__label{font-weight:600;font-size:var(--fs-16)}
+.faq-search{width:100%}
+.faq-count{margin:4px 0 0}
+.faq summary{scroll-margin-top:96px}
+.faq details{scroll-margin-top:88px}
+.faq details:target > summary,.faq details:target{background:linear-gradient(to right,var(--cevher) 0 4px,transparent 4px)}
+.faq details:target > summary{padding-left:16px}
+.faq .faq__answer{font-weight:600}
+.faq .faq__body p:last-child{margin-bottom:0}
+.faq .faq__body .source{margin-top:12px;margin-bottom:6px}
+.faq__terms{margin:0}
+.faq .faq__body .source a,.faq__terms a{overflow-wrap:anywhere}
+
+/* Yöntem */
+.method{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--cizgi)}
+.method li{padding:28px 28px 8px 24px;border-right:1px solid var(--cizgi)}
+.method li:first-child{padding-left:0}
+.method li:last-child{border-right:0}
+.method p{font-size:var(--fs-16);color:var(--kaya-2)}
+.method__cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:860px){
+  .method{grid-template-columns:1fr}
+  .method li{border-right:0;padding-left:0;border-bottom:1px solid var(--cizgi)}
+}
+@media (max-width:420px){.konu-kesit a{grid-template-columns:56px minmax(0,1fr) auto;gap:10px}.konu-kesit{padding:18px 16px 12px}}
+
+/* 2. tur: fotoğraflı kapak altındaki giriş şeridi ve konu bantları */
+.sss-giris{padding-block:clamp(32px,4vw,56px) 0}
+.sss-giris .grid-7-5{align-items:start}
+.sss-giris .most-asked{margin-top:0;border-top:3px solid var(--kaya)}
+.faq-bant{margin:clamp(40px,5vw,64px) 0 0}
+.faq > .faq-bant:first-child{margin-top:8px}
+.faq-bant[hidden]{display:none}
+.faq-bant + details{border-top:0}
+.faq-bant__sayi{display:inline-block;margin-left:6px;padding:1px 10px;border-radius:999px;background:rgba(255,255,255,.16);font-size:var(--fs-14);font-stretch:85%;color:#fff}
+.faq-bant .foto-bant__inner p{max-width:52ch}
+@media (max-width:600px){.faq-bant .foto-bant__inner{padding-right:16px}}
+.faq-bant .foto-bant__inner p + p{margin-top:6px;font-size:var(--fs-14)}
